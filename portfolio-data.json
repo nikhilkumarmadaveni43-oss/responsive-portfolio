@@ -1,0 +1,20 @@
+{
+  "name": "Nikhil Kumar",
+  "title": "Frontend Developer | Student",
+  "about": "I am a Computer Science student interested in Frontend Development, Web Design, and JavaScript.",
+  "skills": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+  "projects": [
+    {
+      "name": "Portfolio Website",
+      "description": "Responsive personal portfolio."
+    },
+    {
+      "name": "Weather App",
+      "description": "Weather API project."
+    },
+    {
+      "name": "To-Do App",
+      "description": "JavaScript task manager."
+    }
+  ]
+}

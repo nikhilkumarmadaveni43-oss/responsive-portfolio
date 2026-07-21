@@ -1,0 +1,6 @@
+console.log("Portfolio Loaded Successfully!");
+
+document.querySelector("form").addEventListener("submit",function(e){
+e.preventDefault();
+alert("Thank you! Your message has been submitted.");
+});
